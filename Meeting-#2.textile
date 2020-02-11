@@ -9,6 +9,10 @@
            6. Nut Bandera González
            7. Sofía García Barbés
 
-* **Discussed:** 
+* **Discussed:** Splitting to create the documentation.
 
-* **Tasks for next week:** 
+* **Decissions:**
+           Teams and documentation tasks:
+
+
+* **Tasks for next week:** Creating a first draft of the documentation to be reviewed by the team in class.
