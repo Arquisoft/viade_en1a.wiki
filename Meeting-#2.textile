@@ -13,6 +13,9 @@
 
 * **Decissions:**
            Teams and documentation tasks:
+ - Team 1: Lucía and Sofía (Introduction and Goals)
+ - Team 2: Nut and Daniel Ruckert (Architecture Constraints)
+ - Team 3: Daniel Mare, Víctor and Adrián (System Scope and Context)
 
 
 * **Tasks for next week:** Creating a first draft of the documentation to be reviewed by the team in class.
