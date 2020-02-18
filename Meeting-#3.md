@@ -1,4 +1,5 @@
 Date: 18/02/2020
+Duration: 1 hour
 ## Members:
 1. Nut Bandera González
 2. Lucía Blanco Llera
