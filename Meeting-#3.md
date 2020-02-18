@@ -11,5 +11,12 @@ Date: 18/02/2020
 ## Decisions discused
 - Tool for creating diagrams for the documentation: PlantUML
 - PlantUML diagrams will be embedded in the documentation
-- Documentation assignment:
+- Documentation assignment (by points):
+ - _4,5,6_: Nut Bandera, Daniel Ruckert.
+ - _7,8,9_: Victor Gonzalo, Daniel Mare, Adrian Perez.
+ - _10,11,12_: Lucia Blanco, Sofia Garcia
+- Branching:
+  - _Documentation_: Separate branch and direct merge to master.
+  - _Development_: Separate branch, pull-request to develop and finally, merge to master when the development is finished. 
+
 
