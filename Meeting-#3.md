@@ -21,6 +21,8 @@ Duration: 1 hour
   * _Documentation_: Separate branch and direct merge to master.
   * _Development_: Separate branch, pull-request to develop and finally, merge to master when the development is finished. Since we are working in subteams, pull requests must be revised by, at least, another subteam member before being accepted and merged to the release branch.
 
+* For development, the code **has** to be documented for clarity purposes
+
 ## Task for next week
 Trying to complete the first draft of the documentation
 
