@@ -11,4 +11,11 @@
 
 * **Discussed:** Division in sub-teams for working with React and Solid. 
 
-* **Tasks for next week:** Create application mockup and screen prototypes.
+* **Tasks for next week:**
+React 
+1. Create application mockup and screen prototypes. 
+2. Build basic graphic interface with login and sign in buttons.
+
+Solid
+1. Allow to upload and download files to pod.
+2. Access pods from friends list.
