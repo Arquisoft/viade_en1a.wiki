@@ -15,7 +15,6 @@
 React 
 1. Create application mockup and screen prototypes. 
 2. Build basic graphic interface with login and sign in buttons.
-
 Solid
 1. Allow to upload and download files to pod.
 2. Access pods from friends list.
