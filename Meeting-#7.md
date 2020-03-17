@@ -1,7 +1,7 @@
 * **Date:** 17/03/2020
 
 * **Members:** 
-           1. Lucía Blanco Llera 
+           1. Lucía Blanco Llera
            2. Víctor Gonzalo Cristóbal
            3. Daniel Rückert García
            4. Adrián Pérez Manso
