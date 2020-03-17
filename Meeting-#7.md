@@ -1,14 +1,13 @@
 * **Date:** 17/03/2020
 
 * **Members:** 
-           1. Lucía Blanco Llera
-           2. Víctor Gonzalo Cristóbal
-           3. Daniel Rückert García
-           4. Adrián Pérez Manso
-           5. Daniel Adrian Mare
-           6. Nut Bandera González
-           7. Sofía García Barbés
-
+1. Nut Bandera González
+2. Lucía Blanco Llera
+3. Sofía García Barbés
+4. Víctor Gonzalo Cristóbal
+5. Daniel Adrian Mare
+6. Adrián Pérez Manso
+7. Daniel Rückert García
 * **Discussed:** Division in sub-teams, lighten up the code, fixing issues and new functionalities and tests 
 
 * **Tasks for next week:**
