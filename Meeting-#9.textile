@@ -1,0 +1,19 @@
+* **Date:** 31/03/2020
+
+* **Members:** 
+           1. Lucía Blanco Llera 
+           2. Víctor Gonzalo Cristóbal
+           3. Daniel Rückert García
+           4. Adrián Pérez Manso
+           5. Daniel Adrian Mare
+           6. Nut Bandera González
+           7. Sofía García Barbés
+
+* **Tasks for next week:** 
+-Lucia and Sofía: List notifications, list shared routes.
+-Daniel Mare and Nut: Upload pictures.
+-React Team(Lucia, Sofia, Nut, Daniel Mare): Show pictures.
+-Solid Team(Daniel Ruckert, Victor, Adrián): Parse routes for interoperability.
+**EVERYONE: TESTS**
+
+
