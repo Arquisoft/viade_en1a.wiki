@@ -10,7 +10,7 @@ Duration: 1 hour
 6. Adrián Pérez Manso
 7. Daniel Rückert García
 
-## Task for next week (Release 2.0):
+* **Tasks for next week(Release 2.0)**:
 -Lucia and Sofía: Tasks from previous week and testing app in real life.
 -Daniel Mare and Nut: Add media when creating route.
 -Solid Team(Daniel Ruckert, Victor, Adrián): Extract common code and remove not used one. Improve security.
