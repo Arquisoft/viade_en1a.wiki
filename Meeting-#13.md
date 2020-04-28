@@ -1,7 +1,6 @@
-Date: 28/04/2020
+* **Date:** 28/04/2020
 
-Duration: 1 hour
-## Members:
+* **Members:** 
 1. Nut Bandera González
 2. Lucía Blanco Llera
 3. Sofía García Barbés
@@ -11,8 +10,8 @@ Duration: 1 hour
 7. Daniel Rückert García
 
 * **Tasks for next week(Release 2.0)**:
--Lucia and Sofía: Tasks from previous week and testing app in real life.
--Daniel Mare and Nut: Add media when creating route.
--Solid Team(Daniel Ruckert, Victor, Adrián): Extract common code and remove not used one. Improve security.
+* Lucia and Sofía: Tasks from previous week and testing app in real life.
+* Daniel Mare and Nut: Add media when creating route.
+* Solid Team(Daniel Ruckert, Victor, Adrián): Extract common code and remove not used one. Improve security.
 
 **EVERYONE: TESTS (CUCUMBER)**
